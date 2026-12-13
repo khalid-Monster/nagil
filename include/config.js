@@ -16,11 +16,11 @@ import {
 
 const firebaseConfig = {
     apiKey: "AIzaSyCXfEAGZ3VQFAYxW1WDlzSGNC4TChTcRJQ",
-  authDomain: "nagil-c852c.firebaseapp.com",
-  projectId: "nagil-c852c",
-  storageBucket: "nagil-c852c.firebasestorage.app",
-  messagingSenderId: "1050841728980",
-  appId: "1:1050841728980:web:f93101456883cf09fa3841"
+    authDomain: "nagil-c852c.firebaseapp.com",
+    projectId: "nagil-c852c",
+    storageBucket: "nagil-c852c.firebasestorage.app",
+    messagingSenderId: "1050841728980",
+    appId: "1:1050841728980:web:f93101456883cf09fa3841"
   };
 
   // Initialize Firebase
