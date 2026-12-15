@@ -243,12 +243,13 @@ body{
     margin: 10px 0px;
     border-radius: 20px;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
+    gap:10px;
 }
 .cash p{
     color: white;
-    font-size: 60px;
+    font-size:45px;
     letter-spacing: 2px;
     font-weight: bold;
 }
