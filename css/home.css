@@ -236,6 +236,33 @@ body{
     color: white;
 }
 
+.cash{
+    width: 90%;
+    height: 100px;
+    background-color: rgb(172, 0, 0);
+    margin: 10px 0px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cash p{
+    color: white;
+    font-size: 60px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.cash .bok{
+    width: 100px;
+    height: 90%;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cash .bok img{
+    height: 80%;
+}
+
 
 .DEVOLOPER{
     width: 90%;
