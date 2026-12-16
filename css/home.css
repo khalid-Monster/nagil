@@ -239,6 +239,7 @@ body{
 .cash{
     width: 90%;
     height: auto;
+    padding: 5px 0px;
     background-color: rgb(172, 0, 0);
     margin: 10px 0px;
     border-radius: 20px;
@@ -246,18 +247,17 @@ body{
     justify-content: center;
     align-items: center;
     flex-direction: column-reverse;
-    gap:15px;
 }
 .cash p{
     color: white;
-    font-size:45px;
+    font-size: 50px;
     letter-spacing: 2px;
     font-weight: bold;
 }
 .cash .bok{
     width: 100px;
-    height: 60px;
-        display: flex;
+    height: 90px;
+    display: flex;
     justify-content: center;
     align-items: center;
 }
